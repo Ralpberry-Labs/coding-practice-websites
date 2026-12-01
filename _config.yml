@@ -1,0 +1,6 @@
+title: "Best Coding Practice Websites: Where to Practice Programming in 2027 (Interview, Competitive, Projects, Katas)"
+description: "Best coding practice websites compared: LeetCode, NeetCode, HackerRank, Codeforces, AtCoder, CSES, Exercism, Codewars, Advent of Code, SQL, frontend, CTF and project sites. Free vs paid, best picks and practice plans for interviews and competitive programming."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

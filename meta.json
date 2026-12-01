@@ -1,0 +1,20 @@
+{
+  "description": "Best coding practice websites compared: LeetCode, NeetCode, HackerRank, Codeforces, AtCoder, CSES, Exercism, Codewars, Advent of Code, SQL, frontend, CTF and project sites. Free vs paid, best picks and practice plans for interviews and competitive programming.",
+  "topics": [
+    "coding-practice",
+    "coding-practice-websites",
+    "leetcode",
+    "leetcode-alternatives",
+    "competitive-programming",
+    "coding-interview",
+    "codeforces",
+    "exercism",
+    "advent-of-code",
+    "sql-practice",
+    "algorithms",
+    "data-structures",
+    "programming-challenges",
+    "katas"
+  ],
+  "pages": true
+}
