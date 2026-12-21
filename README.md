@@ -266,6 +266,7 @@ Problem sites train algorithms. These train the skills used on the job: reading 
 |---|---|---|
 | [Pramp](https://www.pramp.com/) | Free | Peer-to-peer mock interviews; as of July 2024 sessions run on Aced Practice, which the site says is still free |
 | [interviewing.io](https://interviewing.io/) | Mostly paid | Anonymous mocks with engineers from large tech companies |
+| [Aethel interview practice](https://aethel.pro/practice) | Free | No account. Four questions for your role and level, typed or spoken, with an instant check that quotes your own words, or a 3-minute talk with an AI interviewer when a try is open. For warming up on experience questions before a first interview; the check is simple word rules and can be wrong, and there are no coding problems |
 | Friends + a shared editor | Free | Take turns as interviewer using any LeetCode problem; honestly one of the best options |
 
 ---
